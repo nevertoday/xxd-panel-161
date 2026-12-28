@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 161｜Frame-breaking Painted Colour Field: redraws the most recognisable subject of a photo inside an irregular hand-painted rectangle of colour that sits like a second canvas on wide off-white paper, its edges showing light brush marks, bleeding and broken borders, while a few key contours, leaves, lines or dots break out past the colour field. Simplified colour blocks, a few drawn lines, 2–4 brightened colours from the photo, a small subject, very large margins and a few quiet words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-161 or asks for break-the-frame, painted colour-block or framed colour-field illustration from a photo.",
-  "short_description": "框景色场越界志：在白纸上刷一块手工色场当第二画布，主体住在里面又探出一点边",
+  "short_description": "毛边水彩块·越界构图·画室色稿：在白纸上刷一块手工色场当第二画布，主体住在里面又探出一点边",
   "zh-CN": {
-    "name": "框景色场越界志",
+    "name": "毛边水彩块·越界构图·画室色稿",
+    "old_name": "框景色场越界志",
+    "open": "纸当中刷好了一块彩色底框，画里的东西却偏不老实待在里头。野花、车轮和翅膀，都往外探出了一截。",
+    "points": [
+      {
+        "title": "成群的海鸥只留三只",
+        "text": "海边老人那张，原图水面上飞着不少海鸥，远处还有小岛和船桅。成品只留了三只鸟，左上那只的翅尖冲出了上沿。鸟少了、身形放大了，就像贴着头顶要飞出纸面。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "轮子踩出了干刷黄框",
+        "text": "推向日葵那张，粗毛刷扫出一块暖黄底，边缘毛糙。花筐和车架占着中下段，人头两侧空着，下段再密也不挤。车轮探进白纸，细车条更清楚，车也像正推在纸上。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "先在白纸上刷一块带毛边的矩形水彩底，再把主角概括着画进去，最后让车轮、枝叶这类边角探到色块外面。边界一破，白纸就和画连成一片了。",
+    "trick_prompt": "米白纸面大留白，手刷一块带干刷毛边的不规则水彩色块；主角简洁手绘在色块内，局部枝叶或轮廓探出边界，空白处配极少短字。",
+    "when": "背景杂乱但主角鲜明的照片：路边的跑车、推车卖花的人，或是海边的飞鸟。",
     "tagline": "在白纸中间刷一块手工色场当小画布，主角住在里面，又有一点探出边外。",
     "look": "大片米白纸面中间有一块不规则的手刷矩形色场，像白纸上的第二张画布，边缘带着刷痕、晕染和断边，四周留着很宽的白边。照片里最好认的主体用简洁色块和少量描线画在色场里，几根轮廓、枝叶、线条或碎点会越出色场的边界。颜色从照片里取 2–4 种，提亮去灰，鲜活明快。少量字词落在留白或色场边缘。",
     "traits": [
