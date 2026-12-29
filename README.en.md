@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 161｜Frame-breaking Painted Colour Field
+# XXD Panel 161｜Ragged Wash Block · Breaking the Frame · Studio Colour Study
 
 **Paints a small hand-brushed colour block on white paper as a second canvas, with the subject spilling just past its edge.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A rough-edged block of colour sits in the middle of the paper, but the picture refuses to stay inside it. Wildflowers, wheels and wings all poke past the edge.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Only three gulls remain"><br><strong>Only three gulls remain</strong><br>In the image of the elderly person by the sea, the original photo has plenty of gulls flying over the water, with a small island and boat masts in the distance. The finished piece keeps just three birds, and the upper-left bird's wingtip breaks past the top edge of the colour block. With fewer birds, drawn larger, they look ready to fly right off the page.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Wheels roll past the dry-brush frame"><br><strong>Wheels roll past the dry-brush frame</strong><br>In the sunflower bicycle scene, a coarse-bristled brush sweeps out a warm yellow watercolour block with rough edges. The flower crate and bicycle frame take up the lower middle of the image, leaving open space on either side of the person's head, so the dense lower section still feels uncluttered. The wheels reach into the white paper, making the fine spokes easier to see and the bicycle feel as if it is rolling across the page.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Brush a rough-edged rectangular watercolour block onto white paper first. Then sketch the main subject simply inside it, and let details such as wheels or leaves poke beyond the colour. Once the edge is broken, the white paper and the picture become one.
+
+Copy this line:
+
+> Warm white paper with generous blank space; hand-brush an irregular watercolour block with dry-brush ragged edges. Draw the main subject simply inside the colour block, with a few leaves or part of its outline poking past the edge. Add just a few short words in the blank space.
+
+**When to use it:** Photos with a busy background and a clear subject: a sports car by the roadside, a person selling flowers from a pushcart, or birds over the seaside.
+
+**Formerly:** Frame-breaking Painted Colour Field<br>**Keywords:** Framed colour field · Break the frame · Brushed edges · Simplified painting · Wide white margins
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 161 prompt.
 
-- **What it looks like:** In the middle of a wide off-white sheet sits an irregular hand-brushed rectangle of colour, like a second canvas on the paper, its edges showing brush marks, bleeding and broken borders, with broad white margins all round. The most recognisable subject is painted inside it in simple colour blocks and a few drawn lines, while a few contours, leaves, lines or dots cross over the edge of the colour field. Two to four colours from the photo are brightened into a fresh, lively palette. A few words sit in the white space or along the colour edge.
-- **Keywords:** Framed colour field · Break the frame · Brushed edges · Simplified painting · Wide white margins
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

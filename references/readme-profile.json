@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 161｜Frame-breaking Painted Colour Field: redraws the most recognisable subject of a photo inside an irregular hand-painted rectangle of colour that sits like a second canvas on wide off-white paper, its edges showing light brush marks, bleeding and broken borders, while a few key contours, leaves, lines or dots break out past the colour field. Simplified colour blocks, a few drawn lines, 2–4 brightened colours from the photo, a small subject, very large margins and a few quiet words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-161 or asks for break-the-frame, painted colour-block or framed colour-field illustration from a photo.",
+  "skill_description": "XXD Panel 161｜Ragged Wash Block · Breaking the Frame · Studio Colour Study: redraws the most recognisable subject of a photo inside an irregular hand-painted rectangle of colour that sits like a second canvas on wide off-white paper, its edges showing light brush marks, bleeding and broken borders, while a few key contours, leaves, lines or dots break out past the colour field. Simplified colour blocks, a few drawn lines, 2–4 brightened colours from the photo, a small subject, very large margins and a few quiet words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-161 or asks for break-the-frame, painted colour-block or framed colour-field illustration from a photo. Formerly Frame-breaking Painted Colour Field.",
   "short_description": "毛边水彩块·越界构图·画室色稿：在白纸上刷一块手工色场当第二画布，主体住在里面又探出一点边",
   "zh-CN": {
     "name": "毛边水彩块·越界构图·画室色稿",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Frame-breaking Painted Colour Field",
+    "name": "Ragged Wash Block · Breaking the Frame · Studio Colour Study",
+    "old_name": "Frame-breaking Painted Colour Field",
+    "open": "A rough-edged block of colour sits in the middle of the paper, but the picture refuses to stay inside it. Wildflowers, wheels and wings all poke past the edge.",
+    "points": [
+      {
+        "title": "Only three gulls remain",
+        "text": "In the image of the elderly person by the sea, the original photo has plenty of gulls flying over the water, with a small island and boat masts in the distance. The finished piece keeps just three birds, and the upper-left bird's wingtip breaks past the top edge of the colour block. With fewer birds, drawn larger, they look ready to fly right off the page.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "Wheels roll past the dry-brush frame",
+        "text": "In the sunflower bicycle scene, a coarse-bristled brush sweeps out a warm yellow watercolour block with rough edges. The flower crate and bicycle frame take up the lower middle of the image, leaving open space on either side of the person's head, so the dense lower section still feels uncluttered. The wheels reach into the white paper, making the fine spokes easier to see and the bicycle feel as if it is rolling across the page.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "Brush a rough-edged rectangular watercolour block onto white paper first. Then sketch the main subject simply inside it, and let details such as wheels or leaves poke beyond the colour. Once the edge is broken, the white paper and the picture become one.",
+    "trick_prompt": "Warm white paper with generous blank space; hand-brush an irregular watercolour block with dry-brush ragged edges. Draw the main subject simply inside the colour block, with a few leaves or part of its outline poking past the edge. Add just a few short words in the blank space.",
+    "when": "Photos with a busy background and a clear subject: a sports car by the roadside, a person selling flowers from a pushcart, or birds over the seaside.",
     "tagline": "Paints a small hand-brushed colour block on white paper as a second canvas, with the subject spilling just past its edge.",
     "look": "In the middle of a wide off-white sheet sits an irregular hand-brushed rectangle of colour, like a second canvas on the paper, its edges showing brush marks, bleeding and broken borders, with broad white margins all round. The most recognisable subject is painted inside it in simple colour blocks and a few drawn lines, while a few contours, leaves, lines or dots cross over the edge of the colour field. Two to four colours from the photo are brightened into a fresh, lively palette. A few words sit in the white space or along the colour edge.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "色面フレームと越境構図",
-    "tagline": "白い紙の中央に手で刷いた色面を第二の画面として置き、主役が少しだけその外にはみ出します。",
+    "name": "かすれた水彩の色面・枠からはみ出す構図・画室のカラー習作",
+    "old_name": "色面フレームと越境構図",
+    "open": "紙の真ん中に、毛羽立った縁のある色付きの枠が塗られています。でも、絵の中のものはおとなしく収まりません。野花や車輪、翼が、少しだけ外へはみ出しています。",
+    "points": [
+      {
+        "title": "カモメを3羽に絞る",
+        "text": "海辺の年配の人の絵では、元の写真の水面にカモメが何羽も飛び、遠くには小島と船のマストも見えます。仕上がりでは鳥を3羽だけ残し、左上の1羽は翼の先が上端からはみ出しています。鳥の数を減らして姿を大きくすると、頭のすぐ上をかすめて紙の外へ飛んでいきそうです。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "車輪が黄色い色面からはみ出す",
+        "text": "ひまわりを運ぶ人の絵では、毛の粗い筆であたたかみのある黄色の色面を塗り、端をかすれさせています。花かごと自転車のフレームが画面の中ほどから下を占め、頭の左右には余白があります。下のほうに描き込みが集まっても窮屈に見えません。車輪が白い紙にはみ出すことで、細いスポークが見やすくなり、自転車が紙の上を進んでいるようです。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "まず白い紙に、毛羽立った端のある長方形の水彩の色面を塗ります。その中に主役を簡潔に描き、最後に車輪や枝葉のような部分を色面の外へ出します。境界からはみ出させると、白い紙まで絵の一部になります。",
+    "trick_prompt": "アイボリーの紙に大きな余白、ドライブラシで毛羽立った縁の不規則な水彩の色面、主役は色面の中に簡潔な手描きで、枝葉の一部や輪郭が境界からはみ出す、余白に短い文字をほんの少し",
+    "when": "背景が雑然としていても主役がはっきりした写真に。道端のスポーツカー、花を売るために自転車を押す人、海辺を飛ぶ鳥などに向いています。",
+    "tagline": "白い紙の中央に手塗りの色面を小さなキャンバスのように置き、主役を中に描きながら少しだけ外へはみ出させます。",
     "look": "広い生成りの紙の中央に、手で刷いた不揃いな長方形の色面があり、紙の上のもう一枚の画面のように見えます。縁には刷毛の跡、にじみ、途切れた輪郭が残り、四方には広い白い縁が残ります。写真でいちばん目立つ主役は、簡潔な色面と少しの描線でその中に描かれ、いくつかの輪郭、枝葉、線、点が色面の外へはみ出します。色は写真から二〜四色を取り、明るくくすみを抜いて生き生きとまとめます。言葉は余白か色面の縁に少しだけ置きます。",
     "traits": [
-      "色面フレーム",
-      "はみ出す構図",
-      "刷毛の縁",
+      "枠で囲んだ色面",
+      "枠からはみ出す構図",
+      "かすれた縁",
       "簡潔な手描き",
-      "広い白い縁"
+      "広い白の余白"
     ],
     "good": [
       "枠の外に伸ばせる部分がある主役：花の茎、木、腕を上げた人、しっぽの長い猫",
@@ -85,13 +119,30 @@
     ]
   },
   "ko": {
-    "name": "회화적 색면과 경계 넘기",
-    "tagline": "흰 종이 한가운데 손으로 칠한 색면을 두 번째 캔버스처럼 두고, 주인공이 그 경계 밖으로 살짝 나옵니다.",
+    "name": "거친 수채 색면 · 프레임을 벗어나는 구도 · 화실 색채 시안",
+    "old_name": "회화적 색면과 경계 넘기",
+    "open": "종이 한가운데 붓으로 색면을 만들었는데, 그림 속 사물들은 얌전히 그 안에 있지 않아요. 들꽃과 바퀴, 날개가 가장자리 밖으로 살짝 나와 있어요.",
+    "points": [
+      {
+        "title": "갈매기는 세 마리만 남기기",
+        "text": "바닷가의 어르신 그림이에요. 원본 사진에는 물 위를 나는 갈매기가 여럿 있고, 멀리 작은 섬과 돛대도 보여요. 완성 그림에는 새를 세 마리만 남겼고, 왼쪽 위 새의 날개 끝은 위쪽 경계를 넘어갔어요. 새 수를 줄이고 새를 크게 그리니 머리 위에 바짝 붙어 종이 밖으로 날아오를 듯해요.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "바퀴가 마른 붓질의 노란 색면을 넘어가요",
+        "text": "해바라기를 싣고 가는 사람의 그림이에요. 거친 붓으로 따뜻한 노란 바탕을 쓸어 칠해 가장자리를 거칠게 남겼어요. 꽃바구니와 자전거 프레임은 가운데 아래쪽에 모으고, 머리 양옆은 비워 뒀어요. 아래쪽이 촘촘해도 답답하지 않아요. 바퀴가 흰 종이 쪽으로 나와 있어 가느다란 바퀴살이 더 잘 보이고, 자전거가 종이 위를 실제로 굴러가는 듯해요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "흰 종이에 가장자리가 거친 직사각형 수채화 바탕을 먼저 칠해요. 주인공은 단순한 형태로 그 안에 넣고, 마지막에 바퀴나 가지처럼 그림의 가장자리 부분을 색면 밖으로 살짝 빼요. 경계가 깨지면 흰 종이와 그림이 하나로 이어져요.",
+    "trick_prompt": "미색 종이, 넓은 여백, 손으로 칠한 불규칙한 직사각형 수채화 색면, 드라이 브러시 자국이 남은 가장자리. 주인공은 색면 안에 간결한 손그림으로 표현하고, 가지나 윤곽 일부는 경계 밖으로 살짝 나오게. 빈 곳에는 짧은 글자를 아주 조금 배치.",
+    "when": "배경은 복잡하지만 주인공이 또렷한 사진에 잘 맞아요. 길가의 스포츠카, 꽃을 싣고 가는 사람, 바닷가의 새처럼요.",
+    "tagline": "흰 종이 한가운데 손으로 칠한 작은 색면을 또 하나의 캔버스처럼 두고, 주인공은 그 안에 자리 잡으면서 가장자리 밖으로 살짝 나와요.",
     "look": "넓은 미색 종이 가운데에 손으로 칠한 불규칙한 사각 색면이 있어, 종이 위의 두 번째 캔버스처럼 보입니다. 가장자리에는 붓자국, 번짐, 끊긴 테두리가 남고 사방으로 넓은 흰 여백이 있습니다. 사진에서 가장 알아보기 쉬운 주인공은 간결한 색면과 약간의 선으로 그 안에 그려지고, 몇몇 윤곽, 가지와 잎, 선, 점이 색면 밖으로 넘어갑니다. 색은 사진에서 두세 가지, 많게는 네 가지를 골라 밝고 생기 있게 정리합니다. 글은 여백이나 색면 가장자리에 조금만 둡니다.",
     "traits": [
-      "색면 프레임",
-      "경계 넘는 구도",
-      "붓질 가장자리",
+      "액자형 색면",
+      "프레임을 벗어나는 구도",
+      "손으로 칠한 가장자리",
       "간결한 손그림",
       "넓은 흰 여백"
     ],
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "حقل لوني مرسوم يتجاوز الإطار",
-    "tagline": "يرسم بالفرشاة مستطيلاً لونياً صغيراً على ورق أبيض كلوحة ثانية، ويخرج العنصر قليلاً عن حافته.",
+    "name": "ألوان مائية بحواف خشنة · تكوين يخترق الإطار · دراسة ألوان المرسم",
+    "old_name": "حقل لوني مرسوم يتجاوز الإطار",
+    "open": "في وسط الورق مساحة مستطيلة ملوّنة، لكن عناصر الرسم لا تلتزم بالبقاء داخلها. أزهار برية وعجلات وأجنحة تمتدّ قليلاً إلى الخارج.",
+    "points": [
+      {
+        "title": "الإبقاء على ثلاثة طيور نورس فقط",
+        "text": "في صورة الشخص المسن قرب البحر، يظهر في الصورة الأصلية عدد من طيور النورس فوق الماء، مع جزيرة صغيرة وصواري سفن في البعيد. في الرسم بقيت ثلاثة طيور نورس فقط، وطرف جناح الطائر في أعلى اليسار تجاوز الحافة العليا. حين يقلّ عدد الطيور وتكبر أشكالها، تبدو كأنها تطير بمحاذاة الرأس إلى خارج الورقة.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "العجلات تتجاوز الإطار الأصفر",
+        "text": "في صورة الشخص الذي يدفع دراجة محمّلة بعباد الشمس، مسحت فرشاة خشنة خلفية صفراء دافئة ذات حواف مهترئة. تحتل سلة الزهور وإطار الدراجة الجزء الأوسط السفلي، وتبقى مساحة فارغة على جانبي رأس الشخص، فلا يزدحم أسفل الرسم رغم كثافته. تمتد العجلات إلى الورق الأبيض، فتظهر أسلاكها الرفيعة بوضوح أكبر، وتبدو الدراجة كأنها تتحرك فوق الورقة.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "ابدأ على ورق أبيض بمسح مساحة مستطيلة من الألوان المائية ذات حواف خشنة، ثم ارسم العنصر الرئيسي داخلها باختصار. في النهاية، دع أطرافاً مثل العجلات والأغصان تتجاوز بقعة اللون. حين ينكسر الحد، يتصل الورق الأبيض بالرسم.",
+    "trick_prompt": "مساحة بيضاء واسعة على ورق عاجي، بقعة ألوان مائية غير منتظمة مرسومة يدوياً بحواف جافة خشنة؛ العنصر الرئيسي مرسوم ببساطة داخل البقعة، وتمتد بعض الأغصان أو أجزاء من محيط الشكل إلى خارج الحدود، مع كلمات قصيرة قليلة جداً في المساحة الفارغة.",
+    "when": "صور ذات خلفية مزدحمة وعنصر رئيسي واضح: سيارة رياضية على جانب الطريق، شخص يدفع عربة لبيع الزهور، أو طيور تحلّق قرب البحر.",
+    "tagline": "يرسم بقعة لونية صغيرة بالفرشاة في وسط الورق الأبيض كأنها لوحة ثانية، ويستقرّ العنصر الرئيسي داخلها ثم يطلّ قليلاً من حافتها.",
     "look": "في وسط ورقة واسعة بلون أبيض مصفرّ يقع مستطيل لوني غير منتظم مرسوم بالفرشاة، كأنه لوحة ثانية على الورق، تظهر على حوافه آثار الفرشاة وانتشار اللون وحدود متقطعة، وتحيط به هوامش بيضاء عريضة. يُرسم أوضح عنصر في الصورة داخله بكتل لونية بسيطة وخطوط قليلة، بينما تعبر بعض الحدود أو الأوراق أو الخطوط أو النقاط حافة الحقل اللوني إلى الخارج. تُفتَّح من الصورة لونان إلى أربعة ألوان في مجموعة منعشة وحيوية. وتقع كلمات قليلة في الفراغ أو على حافة اللون.",
     "traits": [
-      "حقل لوني مؤطر",
-      "كسر الإطار",
-      "حواف بالفرشاة",
-      "رسم مبسّط",
-      "هوامش بيضاء عريضة"
+      "مساحة لونية مؤطّرة",
+      "تكوين يخترق الإطار",
+      "حواف مرسومة بالفرشاة",
+      "رسم يدوي مختزل",
+      "هوامش بيضاء واسعة"
     ],
     "good": [
       "عناصر فيها جزء يمكن أن يمتد خارج الإطار: ساق زهرة، شجرة، شخص يرفع ذراعه، قطة بذيل طويل",
